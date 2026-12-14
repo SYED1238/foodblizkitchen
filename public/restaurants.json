@@ -4,5 +4,11 @@
     "baseUrl": "https://saveraparadise.foodbliz.in",
     "portalPath": "/admin",
     "active": true
+  },
+  "SMMTAJK22": {
+    "name": "Taj Imperia",
+    "baseUrl": "https://smmtaj-ramanagara.foodbliz.in",
+    "portalPath": "/admin",
+    "active": true
   }
 }
